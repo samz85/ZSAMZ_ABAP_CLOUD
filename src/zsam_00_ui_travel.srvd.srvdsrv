@@ -1,0 +1,4 @@
+@EndUserText.label: 'Travel Service Definition UI'
+define service ZSAM_00_UI_TRAVEL {
+  expose ZSAM_00_I_U_TRAVEL;
+}
