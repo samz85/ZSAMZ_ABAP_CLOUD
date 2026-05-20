@@ -1,4 +1,8 @@
 @EndUserText.label: 'Travel Service Definition UI'
 define service ZSAM_00_UI_TRAVEL {
-  expose ZSAM_00_I_U_TRAVEL;
+  expose ZSAM_00_I_U_TRAVEL   as Travel;
+  expose ZSAM_00_I_U_CUSTOMER as Customer;
+  expose ZSAM_00_I_U_AGENCY   as Agency;
+  expose I_Currency;
+  expose I_Country;
 }
